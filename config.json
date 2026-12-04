@@ -10,7 +10,7 @@
     "https://raw.githubusercontent.com/MaximKiselev/iptv/main/playlist.m3u"
   ],
   "blocked": [
-    "zabava-htlive.cdn.ngenix.net",
+    "htlive.cdn.ngenix.net",
     "ott.watch",
     "ottclub",
     "wink.ru",
