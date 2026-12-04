@@ -13,7 +13,8 @@
     "zabava-htlive.cdn.ngenix.net",
     "ott.watch",
     "ottclub",
-    "wink.ru"
+    "wink.ru",
+"cinerama"
   ],
   "channels_file": "channels.json",
   "output": "playlist.m3u",
