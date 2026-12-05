@@ -1,5 +1,6 @@
 {
   "sources": [
+    "https://iptvmaster.ru/kids.m3u",
     "https://m3u.su/bb3",
     "https://m3u.su/ss",
     "https://m3u.su/rusm",
@@ -14,7 +15,7 @@
     "ott.watch",
     "ottclub",
     "wink.ru",
-"cinerama"
+    "cinerama"
   ],
   "channels_file": "channels.json",
   "output": "playlist.m3u",
@@ -43,7 +44,7 @@
     "keep_non_http": true,
     "user_agent": "Mozilla/5.0 (compatible; IPTV-Updater/1.0)"
   },
-    "speed": {
+  "speed": {
     "enabled": true,
     "rank_by": "speed",
     "min_ratio": 1.3,
