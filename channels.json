@@ -761,7 +761,8 @@
       "name": "Kino TV",
       "group": "Фильмы",
       "match": [
-        "Kino TV"
+        "Kino TV",
+        "Кино ТВ"
       ]
     },
     {
