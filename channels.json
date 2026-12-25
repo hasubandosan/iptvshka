@@ -148,7 +148,8 @@
     {
       "name": "Охота и Рыбалка",
       "match": [
-        "Рыбалка"
+        "Рыбалка",
+        "Ohota Rybalka"
       ],
       "group": "Познавательные",
       "logo": "https://tele100.ru/wp-content/uploads/2018/11/OXOTA_Logo.png"
@@ -584,7 +585,8 @@
     {
       "name": "Кинопремьера HD",
       "match": [
-        "Кинопремьера"
+        "Кинопремьера",
+        "Kinopremyera"
       ],
       "group": "Фильмы"
     },
@@ -621,7 +623,8 @@
       "group": "Фильмы",
       "match": [
         "Kinosemja",
-        "Киносемья"
+        "Киносемья",
+        "Kinosemya"
       ]
     },
     {
@@ -847,6 +850,20 @@
       "group": "Фильмы"
     },
     {
+      "name": "Киноман",
+      "group": "Фильмы",
+      "match": [
+        "Kinoman"
+      ]
+    },
+    {
+      "name": "Киномикс",
+      "group": "Фильмы",
+      "match": [
+        "Kinomiks"
+      ]
+    },
+    {
       "name": "Матч! Футбол 3",
       "match": [
         "Матч! Футбол 3"
@@ -1065,6 +1082,22 @@
     },
     {
       "name": "Малыш"
+    },
+    {
+      "name": "Muzhskoe Kino"
+    },
+    {
+      "name": "Hashe Novoe Kino"
+    },
+    {
+      "name": "Мосфильм",
+      "match": [
+        "Мосфильм",
+        "Mosfilm"
+      ]
+    },
+    {
+      "name": "Kineko"
     }
   ]
 }
