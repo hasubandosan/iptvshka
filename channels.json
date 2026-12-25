@@ -87,6 +87,13 @@
       "group": "Общее"
     },
     {
+      "name": "Твоё ТВ",
+      "match": [
+        "Твоё ТВ"
+      ],
+      "group": "Общее"
+    },
+    {
       "name": "viju+ Planet",
       "match": [
         "viju+ Planet"
@@ -96,14 +103,16 @@
     {
       "name": "viju Nature",
       "match": [
-        "viju Nature"
+        "viju Nature",
+        "Viasat Nature"
       ],
       "group": "Познавательные"
     },
     {
       "name": "viju History",
       "match": [
-        "viju History"
+        "viju History",
+        "Viasat History"
       ],
       "group": "Познавательные"
     },
@@ -347,6 +356,10 @@
       "match": [
         "70-80 TV"
       ]
+    },
+    {
+      "name": "Happy Radio TV",
+      "group": "Музыка"
     },
     {
       "name": "Penthouse Passion HD",
@@ -822,6 +835,14 @@
       ]
     },
     {
+      "name": "Киносат",
+      "group": "Фильмы"
+    },
+    {
+      "name": "Viasat Explore",
+      "group": "Фильмы"
+    },
+    {
       "name": "Матч! Футбол 3",
       "match": [
         "Матч! Футбол 3"
@@ -920,12 +941,6 @@
       "group": "Детские"
     },
     {
-      "name": "Твоё ТВ",
-      "match": [
-        "Твоё ТВ"
-      ]
-    },
-    {
       "name": "51 Radio",
       "match": [
         "51 Radio",
@@ -976,9 +991,6 @@
       ]
     },
     {
-      "name": "Happy Radio TV"
-    },
-    {
       "name": "1Mus"
     },
     {
@@ -1016,6 +1028,12 @@
     },
     {
       "name": "ZenLIFE by Stingray"
+    },
+    {
+      "name": "8 Канал"
+    },
+    {
+      "name": "Суббота"
     }
   ]
 }
