@@ -622,7 +622,8 @@
       "name": "viju TV1000",
       "match": [
         "=viju TV1000",
-        "=viju TV1000 HD"
+        "=viju TV1000 HD",
+        "=TV1000"
       ],
       "group": "Фильмы"
     },
@@ -630,7 +631,8 @@
       "name": "viju TV1000 Comedy",
       "group": "Фильмы",
       "match": [
-        "viju+ Comedy"
+        "viju+ Comedy",
+        "vip Comedy"
       ]
     },
     {
@@ -644,21 +646,24 @@
       "name": "viju TV1000 Premiera",
       "group": "Фильмы",
       "match": [
-        "viju+ Premiere"
+        "viju+ Premiere",
+        "vip Premiere"
       ]
     },
     {
       "name": "viju TV1000 Megahit",
       "group": "Фильмы",
       "match": [
-        "viju+ Megahit"
+        "viju+ Megahit",
+        "VIP Megahit"
       ]
     },
     {
       "name": "viju TV1000 Russkoe",
       "group": "Фильмы",
       "match": [
-        "viju TV1000 Russkoe"
+        "viju TV1000 Russkoe",
+        "=TV1000 кино"
       ]
     },
     {
