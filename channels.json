@@ -663,6 +663,7 @@
       "name": "viju TV1000 Premiera",
       "group": "Фильмы",
       "match": [
+        "viju+ Premiere HD",
         "viju+ Premiere",
         "vip Premiere"
       ]
