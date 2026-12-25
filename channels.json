@@ -1119,7 +1119,8 @@
     {
       "name": "Cartoon Classic",
       "match": [
-        "catroon_classic"
+        "catroon_classic",
+        "Cartoon Classic"
       ]
     },
     {
@@ -1160,6 +1161,12 @@
     },
     {
       "name": "Big Planet"
+    },
+    {
+      "name": "Усадьба"
+    },
+    {
+      "name": "Доктор"
     }
   ]
 }
