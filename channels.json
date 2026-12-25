@@ -558,6 +558,14 @@
       "group": "Adults"
     },
     {
+      "name": "Teen",
+      "group": "Adults"
+    },
+    {
+      "name": "Interracial",
+      "group": "Adults"
+    },
+    {
       "name": "Кинопремьера HD",
       "match": [
         "Кинопремьера"
