@@ -828,6 +828,77 @@
         "Anime"
       ],
       "group": "Детские"
+    },
+    {
+      "name": "Твоё ТВ",
+      "match": [
+        "Твоё ТВ"
+      ]
+    },
+    {
+      "name": "51 Radio",
+      "match": [
+        "51 Radio",
+        "Radio 51"
+      ]
+    },
+    {
+      "name": "Наука"
+    },
+    {
+      "name": "Prosto Fishing",
+      "match": [
+        "Рыбалка",
+        "Prosto Fishing"
+      ]
+    },
+    {
+      "name": "ESPN"
+    },
+    {
+      "name": "Sky Sports"
+    },
+    {
+      "name": "Tom and Jerry"
+    },
+    {
+      "name": "СоюзМультфильм"
+    },
+    {
+      "name": "Чип и Дейл"
+    },
+    {
+      "name": "Музыка 1 International"
+    },
+    {
+      "name": "Музыка 2 International"
+    },
+    {
+      "name": "Power Dance"
+    },
+    {
+      "name": "70-80 TV"
+    },
+    {
+      "name": "Retro Music",
+      "match": [
+        "Retro_Music_Television"
+      ]
+    },
+    {
+      "name": "Happy Radio TV"
+    },
+    {
+      "name": "1Mus"
+    },
+    {
+      "name": "Factoria TV"
+    },
+    {
+      "name": "Ocko Star"
+    },
+    {
+      "name": "Reload Radio Music"
     }
   ]
 }
