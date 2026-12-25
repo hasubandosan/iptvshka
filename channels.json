@@ -1104,6 +1104,18 @@
     },
     {
       "name": "Кино 24"
+    },
+    {
+      "name": "Дикий"
+    },
+    {
+      "name": "Детский мир"
+    },
+    {
+      "name": "Cartoon Classic",
+      "match": [
+        "catroon_classic"
+      ]
     }
   ]
 }
