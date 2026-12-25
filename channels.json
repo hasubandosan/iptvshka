@@ -1087,7 +1087,11 @@
       "name": "Muzhskoe Kino"
     },
     {
-      "name": "Hashe Novoe Kino"
+      "name": "Hashe Novoe Kino",
+      "match": [
+        "Hashe Novoe Kino",
+        "Новое Кино"
+      ]
     },
     {
       "name": "Мосфильм",
