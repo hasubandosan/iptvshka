@@ -1,5 +1,6 @@
 {
   "sources": [
+    "https://raw.githubusercontent.com/slava-67/TV/IPTV/avto-iptv-tva.m3u",
     "https://iptvmaster.ru/kids-all.m3u",
     "https://iptvmaster.ru/kids.m3u",
     "https://iptvmaster.ru/multfilm.m3u",
