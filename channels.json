@@ -631,7 +631,8 @@
       "name": "Kinopokaz",
       "group": "Фильмы",
       "match": [
-        "Kinopokaz"
+        "Kinopokaz",
+        "Кинопоказ"
       ]
     },
     {
