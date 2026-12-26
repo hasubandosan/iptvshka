@@ -1,10 +1,7 @@
 {
   "channels": [
     {
-      "name": "Первый Канал HD",
-      "match": [
-        "Первый Канал HD"
-      ],
+      "name": "Первый Канал",
       "group": "Общее",
       "logo": "https://tv.ucoz.club/i/1.png"
     },
