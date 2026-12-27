@@ -1035,16 +1035,25 @@
       ]
     },
     {
-      "name": "Antenna Кино 80-х",
-      "group": "Фильмы"
+      "name": "Antenna Кино 80-х (Classics)",
+      "group": "Фильмы",
+      "match": [
+        "Antenna Кино 80-х"
+      ]
     },
     {
-      "name": "Antenna Фэнтези",
-      "group": "Фильмы"
+      "name": "Antenna Фэнтези (Fantasy)",
+      "group": "Фильмы",
+      "match": [
+        "Antenna Фэнтези"
+      ]
     },
     {
-      "name": "Antenna Кино 2000-х",
-      "group": "Фильмы"
+      "name": "Antenna Кино 2000-х (Classics)",
+      "group": "Фильмы",
+      "match": [
+        "Antenna Кино 2000-х"
+      ]
     },
     {
       "name": "Кинокомедия (Comedy)",
@@ -1054,8 +1063,11 @@
       ]
     },
     {
-      "name": "Hollywood",
-      "group": "Фильмы"
+      "name": "Hollywood (Classics)",
+      "group": "Фильмы",
+      "match": [
+        "Hollywood"
+      ]
     },
     {
       "name": "Золотая Коллекция (USSR)",
@@ -1117,8 +1129,11 @@
       ]
     },
     {
-      "name": "Antenna Кино 70-х",
-      "group": "Фильмы"
+      "name": "Antenna Кино 70-х (Classics)",
+      "group": "Фильмы",
+      "match": [
+        "Antenna Кино 70-х"
+      ]
     },
     {
       "name": "Antenna Детективы (Боевики)",
