@@ -529,11 +529,89 @@
       "group": "Adults"
     },
     {
-      "name": "Adult IPTV Big Ass",
+      "name": "Dorcel HD Smakovka",
       "group": "Adults",
       "match": [
-        "Adult IPTV Big Ass"
+        "Dorcel HD",
+        "Dorcel",
+        "Dorcel TV HD"
       ]
+    },
+    {
+      "name": "Brazzers TV",
+      "group": "Adults",
+      "match": [
+        "Brazzers TV"
+      ]
+    },
+    {
+      "name": "Reality Kings TV",
+      "group": "Adults",
+      "match": [
+        "RK TV",
+        "Reality Kings"
+      ]
+    },
+    {
+      "name": "Barely Legal",
+      "group": "Adults"
+    },
+    {
+      "name": "Blue Hustler",
+      "group": "Adults"
+    },
+    {
+      "name": "Brazzers TV Europa",
+      "group": "Adults"
+    },
+    {
+      "name": "Russkaya Noch",
+      "group": "Adults"
+    },
+    {
+      "name": "Extasy HD",
+      "group": "Adults",
+      "match": [
+        "Extasy HD"
+      ]
+    },
+    {
+      "name": "Extasy 4K",
+      "group": "Adults"
+    },
+    {
+      "name": "Babes TV",
+      "group": "Adults"
+    },
+    {
+      "name": "PassionXXX",
+      "group": "Adults"
+    },
+    {
+      "name": "Desire",
+      "group": "Adults"
+    },
+    {
+      "name": "Erox",
+      "match": [
+        "Erox"
+      ],
+      "group": "Adults"
+    },
+    {
+      "name": "Eroxxx",
+      "group": "Adults"
+    },
+    {
+      "name": "EroXXX_HD",
+      "group": "Adults"
+    },
+    {
+      "name": "Кино International 18+",
+      "match": [
+        "Кино 18+"
+      ],
+      "group": "Adults"
     },
     {
       "name": "Adult IPTV Big Tits",
@@ -543,17 +621,18 @@
       ]
     },
     {
-      "name": "Adult IPTV Big Dick",
+      "name": "Adult IPTV Big Ass",
       "group": "Adults",
       "match": [
-        "Adult IPTV Big Dick"
+        "Adult IPTV Big Ass"
       ]
     },
     {
-      "name": "Adult IPTV Blonde",
+      "name": "Adult IPTV Teen",
       "group": "Adults",
       "match": [
-        "Adult IPTV Blonde"
+        "Adult IPTV Teen",
+        "Teen"
       ]
     },
     {
@@ -564,10 +643,19 @@
       ]
     },
     {
+      "name": "Adult IPTV Blonde",
+      "group": "Adults",
+      "match": [
+        "Adult IPTV Blonde",
+        "Blonde"
+      ]
+    },
+    {
       "name": "Adult IPTV Interracial",
       "group": "Adults",
       "match": [
-        "Adult IPTV Interracial"
+        "Adult IPTV Interracial",
+        "Interracial"
       ]
     },
     {
@@ -579,11 +667,10 @@
       ]
     },
     {
-      "name": "Adult IPTV Pornstar",
+      "name": "Adult IPTV Big Dick",
       "group": "Adults",
       "match": [
-        "Adult IPTV Pornstar",
-        "Pornstar"
+        "Adult IPTV Big Dick"
       ]
     },
     {
@@ -602,13 +689,6 @@
       ]
     },
     {
-      "name": "Adult IPTV Teen",
-      "group": "Adults",
-      "match": [
-        "Adult IPTV Teen"
-      ]
-    },
-    {
       "name": "Adult IPTV Threesome",
       "group": "Adults",
       "match": [
@@ -616,129 +696,7 @@
       ]
     },
     {
-      "name": "Brazzers TV",
-      "group": "Adults",
-      "match": [
-        "Brazzers TV"
-      ]
-    },
-    {
-      "name": "Dorcel HD Smakovka",
-      "group": "Adults",
-      "match": [
-        "Dorcel HD",
-        "Dorcel",
-        "Dorcel TV HD"
-      ]
-    },
-    {
-      "name": "Erox",
-      "match": [
-        "Erox"
-      ],
-      "group": "Adults"
-    },
-    {
-      "name": "Eroxxx",
-      "match": [
-        "Eroxxx"
-      ],
-      "group": "Adults"
-    },
-    {
-      "name": "Extasy HD",
-      "group": "Adults",
-      "match": [
-        "Extasy HD"
-      ]
-    },
-    {
-      "name": "Reality Kings",
-      "group": "Adults",
-      "match": [
-        "Reality Kings"
-      ]
-    },
-    {
-      "name": "Blonde",
-      "group": "Adults"
-    },
-    {
       "name": "Gangbang",
-      "group": "Adults"
-    },
-    {
-      "name": "Erox",
-      "group": "Adults"
-    },
-    {
-      "name": "Extasy 4K",
-      "group": "Adults"
-    },
-    {
-      "name": "Eroxxx",
-      "group": "Adults"
-    },
-    {
-      "name": "Desire",
-      "group": "Adults"
-    },
-    {
-      "name": "Blue Hustler",
-      "group": "Adults"
-    },
-    {
-      "name": "Brazzers TV Europa",
-      "group": "Adults"
-    },
-    {
-      "name": "Кино International 18+",
-      "match": [
-        "Кино 18+"
-      ],
-      "group": "Adults"
-    },
-    {
-      "name": "EroXXX_HD",
-      "group": "Adults"
-    },
-    {
-      "name": "Brazzers TV",
-      "group": "Adults"
-    },
-    {
-      "name": "Barely Legal",
-      "group": "Adults"
-    },
-    {
-      "name": "Russkaya Noch",
-      "group": "Adults"
-    },
-    {
-      "name": "Reality King TV",
-      "match": [
-        "RK TV"
-      ],
-      "group": "Adults"
-    },
-    {
-      "name": "Babes TV",
-      "group": "Adults"
-    },
-    {
-      "name": "PassionXXX",
-      "group": "Adults"
-    },
-    {
-      "name": "Rough",
-      "group": "Adults"
-    },
-    {
-      "name": "Teen",
-      "group": "Adults"
-    },
-    {
-      "name": "Interracial",
       "group": "Adults"
     },
     {
