@@ -972,7 +972,7 @@
       ]
     },
     {
-      "name": "Yes Movies Action",
+      "name": "Yes Movies Action (Боевики)",
       "group": "Фильмы",
       "match": [
         "Yes Movies Action"
@@ -995,7 +995,7 @@
       ]
     },
     {
-      "name": "Amedia Hit",
+      "name": "Amedia Hit (Hits)",
       "group": "Фильмы",
       "match": [
         "Amedia Hit"
@@ -1181,8 +1181,11 @@
       ]
     },
     {
-      "name": "Antenna Супергерои",
-      "group": "Фильмы"
+      "name": "Antenna Супергерои (Fantasy)",
+      "group": "Фильмы",
+      "match": [
+        "Antenna Супергерои"
+      ]
     },
     {
       "name": "Antenna Боевики (Боевики)",
@@ -1206,8 +1209,11 @@
       ]
     },
     {
-      "name": "КАДР Фантастика",
-      "group": "Фильмы"
+      "name": "КАДР Фантастика (Fantasy)",
+      "group": "Фильмы",
+      "match": [
+        "КАДР Фантастика"
+      ]
     },
     {
       "name": "КАДР Комедия (Comedy)",
@@ -1272,8 +1278,11 @@
       "group": "Фильмы"
     },
     {
-      "name": "Фэнтези Фильмы",
-      "group": "Фильмы"
+      "name": "Фэнтези Фильмы (Fantasy)",
+      "group": "Фильмы",
+      "match": [
+        "Фэнтези Фильмы"
+      ]
     },
     {
       "name": "Матч! Футбол 3",
