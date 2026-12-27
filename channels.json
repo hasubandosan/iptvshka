@@ -742,6 +742,56 @@
       "group": "Adults"
     },
     {
+      "name": "viju TV1000",
+      "match": [
+        "=viju TV1000",
+        "=viju TV1000 HD",
+        "=TV1000"
+      ],
+      "group": "Фильмы"
+    },
+    {
+      "name": "viju TV1000 Comedy",
+      "group": "Фильмы",
+      "match": [
+        "viju+ Comedy",
+        "vip Comedy"
+      ]
+    },
+    {
+      "name": "viju TV1000 Action",
+      "group": "Фильмы",
+      "match": [
+        "TV1000 Action HD",
+        "TV1000 Action"
+      ]
+    },
+    {
+      "name": "viju TV1000 Premiera",
+      "group": "Фильмы",
+      "match": [
+        "viju+ Premiere HD",
+        "viju+ Premiere",
+        "vip Premiere"
+      ]
+    },
+    {
+      "name": "viju TV1000 Megahit",
+      "group": "Фильмы",
+      "match": [
+        "viju+ Megahit",
+        "VIP Megahit"
+      ]
+    },
+    {
+      "name": "viju TV1000 Russkoe",
+      "group": "Фильмы",
+      "match": [
+        "viju TV1000 Russkoe",
+        "=TV1000 кино"
+      ]
+    },
+    {
       "name": "Кинопремьера HD",
       "match": [
         "Кинопремьера",
@@ -795,56 +845,6 @@
       ]
     },
     {
-      "name": "viju TV1000",
-      "match": [
-        "=viju TV1000",
-        "=viju TV1000 HD",
-        "=TV1000"
-      ],
-      "group": "Фильмы"
-    },
-    {
-      "name": "viju TV1000 Comedy",
-      "group": "Фильмы",
-      "match": [
-        "viju+ Comedy",
-        "vip Comedy"
-      ]
-    },
-    {
-      "name": "viju TV1000 Action",
-      "group": "Фильмы",
-      "match": [
-        "TV1000 Action HD",
-        "TV1000 Action"
-      ]
-    },
-    {
-      "name": "viju TV1000 Premiera",
-      "group": "Фильмы",
-      "match": [
-        "viju+ Premiere HD",
-        "viju+ Premiere",
-        "vip Premiere"
-      ]
-    },
-    {
-      "name": "viju TV1000 Megahit",
-      "group": "Фильмы",
-      "match": [
-        "viju+ Megahit",
-        "VIP Megahit"
-      ]
-    },
-    {
-      "name": "viju TV1000 Russkoe",
-      "group": "Фильмы",
-      "match": [
-        "viju TV1000 Russkoe",
-        "=TV1000 кино"
-      ]
-    },
-    {
       "name": "TV 21 International",
       "group": "Фильмы",
       "match": [
@@ -857,13 +857,6 @@
         "KINO TV HD"
       ],
       "group": "Фильмы"
-    },
-    {
-      "name": "Мосфильм",
-      "group": "Фильмы",
-      "match": [
-        "Мосфильм"
-      ]
     },
     {
       "name": "Дом Кино",
@@ -886,6 +879,13 @@
       "match": [
         "Dom Kino Premium",
         "Дом Кино Премиум HD"
+      ]
+    },
+    {
+      "name": "Мосфильм",
+      "group": "Фильмы",
+      "match": [
+        "Мосфильм"
       ]
     },
     {
