@@ -514,6 +514,14 @@
       "group": "Музыка"
     },
     {
+      "name": "Factoria TV",
+      "group": "Музыка"
+    },
+    {
+      "name": "TVM3",
+      "group": "Музыка"
+    },
+    {
       "name": "Penthouse Passion HD",
       "match": [
         "Penthouse Passion HD"
@@ -1369,12 +1377,6 @@
     {
       "name": "Antenna Мультфильмы",
       "group": "Детские"
-    },
-    {
-      "name": "Factoria TV"
-    },
-    {
-      "name": "TVM3"
     }
   ]
 }
