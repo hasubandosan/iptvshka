@@ -877,6 +877,20 @@
       "group": "Фильмы"
     },
     {
+      "name": "Antenna Кино 80-х (Classics)",
+      "group": "Фильмы",
+      "match": [
+        "Antenna Кино 80-х"
+      ]
+    },
+    {
+      "name": "Antenna Кино 2000-х (Classics)",
+      "group": "Фильмы",
+      "match": [
+        "Antenna Кино 2000-х"
+      ]
+    },
+    {
       "name": "viju TV1000 Russkoe (RU)",
       "group": "Фильмы",
       "match": [
@@ -961,20 +975,6 @@
         "=TV1000"
       ],
       "group": "Фильмы"
-    },
-    {
-      "name": "Antenna Кино 80-х (Classics)",
-      "group": "Фильмы",
-      "match": [
-        "Antenna Кино 80-х"
-      ]
-    },
-    {
-      "name": "Antenna Кино 2000-х (Classics)",
-      "group": "Фильмы",
-      "match": [
-        "Antenna Кино 2000-х"
-      ]
     },
     {
       "name": "Киномикс",
