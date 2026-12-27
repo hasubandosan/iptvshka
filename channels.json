@@ -965,6 +965,62 @@
       "group": "Детские"
     },
     {
+      "name": "КАДР Мульт",
+      "group": "Детские"
+    },
+    {
+      "name": "КАДР Аниме",
+      "group": "Детские"
+    },
+    {
+      "name": "КАДР Малыши",
+      "group": "Детские"
+    },
+    {
+      "name": "Antenna Детское",
+      "group": "Детские"
+    },
+    {
+      "name": "Antenna Anime",
+      "group": "Детские"
+    },
+    {
+      "name": "Cartoon Classic",
+      "match": [
+        "catroon_classic",
+        "Cartoon Classic"
+      ],
+      "group": "Детские"
+    },
+    {
+      "name": "Детский мир",
+      "group": "Детские"
+    },
+    {
+      "name": "Малыш",
+      "group": "Детские"
+    },
+    {
+      "name": "TiJi",
+      "group": "Детские"
+    },
+    {
+      "name": "Gulli Girl",
+      "group": "Детские"
+    },
+    {
+      "name": "Мультиландия",
+      "group": "Детские"
+    },
+    {
+      "name": "СТС Kids",
+      "group": "Детские"
+    },
+    {
+      "name": "СоюзМультфильм",
+      "group": "Детские"
+    },
+    {
       "name": "51 Radio",
       "match": [
         "51 Radio",
@@ -989,9 +1045,6 @@
     },
     {
       "name": "Tom and Jerry"
-    },
-    {
-      "name": "СоюзМультфильм"
     },
     {
       "name": "Чип и Дейл"
@@ -1072,21 +1125,6 @@
       "name": "Бобёр"
     },
     {
-      "name": "Gulli Girl"
-    },
-    {
-      "name": "Мультиландия"
-    },
-    {
-      "name": "СТС Kids"
-    },
-    {
-      "name": "TiJi"
-    },
-    {
-      "name": "Малыш"
-    },
-    {
       "name": "Muzhskoe Kino"
     },
     {
@@ -1114,16 +1152,6 @@
     },
     {
       "name": "Дикий"
-    },
-    {
-      "name": "Детский мир"
-    },
-    {
-      "name": "Cartoon Classic",
-      "match": [
-        "catroon_classic",
-        "Cartoon Classic"
-      ]
     },
     {
       "name": "Magnat HD"
@@ -1183,13 +1211,7 @@
       "name": "Antenna Кино 80-х"
     },
     {
-      "name": "Antenna Anime"
-    },
-    {
       "name": "Antenna Детективы"
-    },
-    {
-      "name": "Antenna Детское"
     },
     {
       "name": "Antenna Для всей семьи"
@@ -1234,12 +1256,6 @@
       "name": "КАДР Хиты"
     },
     {
-      "name": "КАДР Малыши"
-    },
-    {
-      "name": "КАДР Мульт"
-    },
-    {
       "name": "КАДР Наука"
     },
     {
@@ -1253,9 +1269,6 @@
     },
     {
       "name": "КАДР Мелодрама"
-    },
-    {
-      "name": "КАДР Аниме"
     },
     {
       "name": "КАДР Природа"
