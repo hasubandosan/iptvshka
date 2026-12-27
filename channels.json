@@ -299,6 +299,13 @@
       "group": "Музыка"
     },
     {
+      "name": "Retro Music",
+      "match": [
+        "Retro_Music_Television"
+      ],
+      "group": "Музыка"
+    },
+    {
       "name": "DanceHits80",
       "match": [
         "DanceHits80"
@@ -311,6 +318,27 @@
         "MTV 90s"
       ],
       "group": "Музыка"
+    },
+    {
+      "name": "Now 90",
+      "group": "Музыка",
+      "match": [
+        "Now 90"
+      ]
+    },
+    {
+      "name": "Now 80",
+      "group": "Музыка",
+      "match": [
+        "Now 80"
+      ]
+    },
+    {
+      "name": "70-80 TV",
+      "group": "Музыка",
+      "match": [
+        "70-80 TV"
+      ]
     },
     {
       "name": "Deluxe Rap",
@@ -411,28 +439,11 @@
       "group": "Музыка"
     },
     {
-      "name": "Now 90",
-      "group": "Музыка",
-      "match": [
-        "Now 90"
-      ]
-    },
-    {
-      "name": "Now 80",
-      "group": "Музыка",
-      "match": [
-        "Now 80"
-      ]
-    },
-    {
-      "name": "70-80 TV",
-      "group": "Музыка",
-      "match": [
-        "70-80 TV"
-      ]
-    },
-    {
       "name": "Happy Radio TV",
+      "group": "Музыка"
+    },
+    {
+      "name": "Ocko Star",
       "group": "Музыка"
     },
     {
@@ -448,22 +459,7 @@
       "group": "Музыка"
     },
     {
-      "name": "Retro Music",
-      "match": [
-        "Retro_Music_Television"
-      ],
-      "group": "Музыка"
-    },
-    {
       "name": "1Mus",
-      "group": "Музыка"
-    },
-    {
-      "name": "70-80 TV",
-      "group": "Музыка"
-    },
-    {
-      "name": "Ocko Star",
       "group": "Музыка"
     },
     {
