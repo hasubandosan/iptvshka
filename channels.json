@@ -976,26 +976,27 @@
       ]
     },
     {
+      "name": "Hashe Novoe Kino (RU)",
+      "match": [
+        "Hashe Novoe Kino",
+        "Новое Кино",
+        "Наше Новое Кино"
+      ],
+      "group": "Фильмы"
+    },
+    {
+      "name": "Родное кино (RU)",
+      "group": "Фильмы",
+      "match": [
+        "Родное кино"
+      ]
+    },
+    {
       "name": "Русский Детектив (RU)",
       "group": "Фильмы",
       "match": [
         "Russkiy Detektiv",
         "Русский Детектив"
-      ]
-    },
-    {
-      "name": "Родное Кино (RU)",
-      "group": "Фильмы",
-      "match": [
-        "Родное Кино"
-      ]
-    },
-    {
-      "name": "Русский Иллюзия (RU)",
-      "group": "Фильмы",
-      "match": [
-        "Russkiy Illusion",
-        "Русский Иллюзия"
       ]
     },
     {
@@ -1007,20 +1008,12 @@
       ]
     },
     {
-      "name": "Родное кино (RU)",
+      "name": "Русский Иллюзия (RU)",
       "group": "Фильмы",
       "match": [
-        "Родное кино"
+        "Russkiy Illusion",
+        "Русский Иллюзия"
       ]
-    },
-    {
-      "name": "Hashe Novoe Kino (RU)",
-      "match": [
-        "Hashe Novoe Kino",
-        "Новое Кино",
-        "Наше Новое Кино"
-      ],
-      "group": "Фильмы"
     },
     {
       "name": "viju TV1000 Premiera (Новинки)",
@@ -1063,17 +1056,17 @@
       ]
     },
     {
-      "name": "Antenna Для всей семьи (Family)",
-      "group": "Фильмы",
-      "match": [
-        "Antenna Для всей семьи"
-      ]
-    },
-    {
       "name": "Antenna Семейные (Family)",
       "group": "Фильмы",
       "match": [
         "Antenna Семейные"
+      ]
+    },
+    {
+      "name": "Antenna Для всей семьи (Family)",
+      "group": "Фильмы",
+      "match": [
+        "Antenna Для всей семьи"
       ]
     },
     {
