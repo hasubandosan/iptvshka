@@ -102,14 +102,6 @@
       "group": "Познавательные"
     },
     {
-      "name": "viju Nature",
-      "match": [
-        "viju Nature",
-        "Viasat Nature"
-      ],
-      "group": "Познавательные"
-    },
-    {
       "name": "viju History",
       "match": [
         "viju History",
@@ -125,18 +117,11 @@
       "group": "Познавательные"
     },
     {
-      "name": "Охотник и рыболов",
+      "name": "Discovery Channel",
+      "group": "Познавательные",
       "match": [
-        "Охотник и рыболов"
-      ],
-      "group": "Познавательные"
-    },
-    {
-      "name": "Мужской",
-      "match": [
-        "Мужской"
-      ],
-      "group": "Познавательные"
+        "Discovery Channel"
+      ]
     },
     {
       "name": "Неизвестная планета",
@@ -147,25 +132,9 @@
       "logo": "https://market.aiui.ru/static/new2/img/logo/Unknown%20Planet%20TV%20logo.png"
     },
     {
-      "name": "Охота и Рыбалка",
+      "name": "Моя Планета",
       "match": [
-        "Рыбалка",
-        "Ohota Rybalka"
-      ],
-      "group": "Познавательные",
-      "logo": "https://tele100.ru/wp-content/uploads/2018/11/OXOTA_Logo.png"
-    },
-    {
-      "name": "Загородная жизнь",
-      "match": [
-        "Загородная жизнь"
-      ],
-      "group": "Познавательные"
-    },
-    {
-      "name": "Animal Planet",
-      "match": [
-        "Animal Planet"
+        "Моя Планета"
       ],
       "group": "Познавательные"
     },
@@ -178,10 +147,46 @@
       "group": "Познавательные"
     },
     {
-      "name": "Моя Планета",
+      "name": "Наука",
+      "group": "Познавательные"
+    },
+    {
+      "name": "КАДР Наука",
+      "group": "Познавательные"
+    },
+    {
+      "name": "Da Vinci",
+      "group": "Познавательные"
+    },
+    {
+      "name": "Big Planet",
+      "group": "Познавательные"
+    },
+    {
+      "name": "viju Nature",
       "match": [
-        "Моя Планета"
+        "viju Nature",
+        "Viasat Nature"
       ],
+      "group": "Познавательные"
+    },
+    {
+      "name": "КАДР Природа",
+      "group": "Познавательные"
+    },
+    {
+      "name": "Animal Planet",
+      "match": [
+        "Animal Planet"
+      ],
+      "group": "Познавательные"
+    },
+    {
+      "name": "Зоопарк",
+      "group": "Познавательные"
+    },
+    {
+      "name": "Дикий",
       "group": "Познавательные"
     },
     {
@@ -192,11 +197,24 @@
       ]
     },
     {
-      "name": "Discovery Channel",
-      "group": "Познавательные",
+      "name": "Охотник и рыболов",
       "match": [
-        "Discovery Channel"
-      ]
+        "Охотник и рыболов"
+      ],
+      "group": "Познавательные"
+    },
+    {
+      "name": "oxotaribalka",
+      "group": "Познавательные"
+    },
+    {
+      "name": "Охота и Рыбалка",
+      "match": [
+        "Рыбалка",
+        "Ohota Rybalka"
+      ],
+      "group": "Познавательные",
+      "logo": "https://tele100.ru/wp-content/uploads/2018/11/OXOTA_Logo.png"
     },
     {
       "name": "Prosto Fishing",
@@ -207,31 +225,7 @@
       "group": "Познавательные"
     },
     {
-      "name": "Наука",
-      "group": "Познавательные"
-    },
-    {
       "name": "Кулинар ТВ",
-      "group": "Познавательные"
-    },
-    {
-      "name": "8 Канал",
-      "group": "Познавательные"
-    },
-    {
-      "name": "Живи Активно",
-      "group": "Познавательные"
-    },
-    {
-      "name": "Бобёр",
-      "group": "Познавательные"
-    },
-    {
-      "name": "Дикий",
-      "group": "Познавательные"
-    },
-    {
-      "name": "Magnat HD",
       "group": "Познавательные"
     },
     {
@@ -239,19 +233,11 @@
       "group": "Познавательные"
     },
     {
-      "name": "Зоопарк",
+      "name": "Живи Активно",
       "group": "Познавательные"
     },
     {
-      "name": "oxotaribalka",
-      "group": "Познавательные"
-    },
-    {
-      "name": "Big Planet",
-      "group": "Познавательные"
-    },
-    {
-      "name": "Усадьба",
+      "name": "8 Канал",
       "group": "Познавательные"
     },
     {
@@ -259,15 +245,29 @@
       "group": "Познавательные"
     },
     {
-      "name": "Da Vinci",
+      "name": "Загородная жизнь",
+      "match": [
+        "Загородная жизнь"
+      ],
       "group": "Познавательные"
     },
     {
-      "name": "КАДР Наука",
+      "name": "Мужской",
+      "match": [
+        "Мужской"
+      ],
       "group": "Познавательные"
     },
     {
-      "name": "КАДР Природа",
+      "name": "Бобёр",
+      "group": "Познавательные"
+    },
+    {
+      "name": "Усадьба",
+      "group": "Познавательные"
+    },
+    {
+      "name": "Magnat HD",
       "group": "Познавательные"
     },
     {
