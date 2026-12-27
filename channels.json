@@ -360,6 +360,69 @@
       "group": "Музыка"
     },
     {
+      "name": "51 Radio",
+      "match": [
+        "51 Radio",
+        "Radio 51"
+      ],
+      "group": "Музыка"
+    },
+    {
+      "name": "Power Dance",
+      "group": "Музыка"
+    },
+    {
+      "name": "Retro Music",
+      "match": [
+        "Retro_Music_Television"
+      ],
+      "group": "Музыка"
+    },
+    {
+      "name": "1Mus",
+      "group": "Музыка"
+    },
+    {
+      "name": "70-80 TV",
+      "group": "Музыка"
+    },
+    {
+      "name": "Ocko Star",
+      "group": "Музыка"
+    },
+    {
+      "name": "Reload Radio Music",
+      "group": "Музыка"
+    },
+    {
+      "name": "Stingray Classic Rock",
+      "group": "Музыка"
+    },
+    {
+      "name": "Stingray Nothin' But 90s",
+      "group": "Музыка"
+    },
+    {
+      "name": "Stingray Smooth Jazz",
+      "group": "Музыка"
+    },
+    {
+      "name": "Stingray The Spa",
+      "group": "Музыка"
+    },
+    {
+      "name": "Stingray Urban Beat",
+      "group": "Музыка"
+    },
+    {
+      "name": "Stingray Naturescape",
+      "group": "Музыка"
+    },
+    {
+      "name": "ZenLIFE by Stingray",
+      "group": "Музыка"
+    },
+    {
       "name": "Penthouse Passion HD",
       "match": [
         "Penthouse Passion HD"
@@ -1021,13 +1084,6 @@
       "group": "Детские"
     },
     {
-      "name": "51 Radio",
-      "match": [
-        "51 Radio",
-        "Radio 51"
-      ]
-    },
-    {
       "name": "Наука"
     },
     {
@@ -1056,55 +1112,13 @@
       "name": "Музыка 2 International"
     },
     {
-      "name": "Power Dance"
-    },
-    {
-      "name": "70-80 TV"
-    },
-    {
-      "name": "Retro Music",
-      "match": [
-        "Retro_Music_Television"
-      ]
-    },
-    {
-      "name": "1Mus"
-    },
-    {
       "name": "Factoria TV"
-    },
-    {
-      "name": "Ocko Star"
-    },
-    {
-      "name": "Reload Radio Music"
     },
     {
       "name": "TVM3"
     },
     {
-      "name": "Stingray Classic Rock"
-    },
-    {
-      "name": "Stingray Nothin' But 90s"
-    },
-    {
-      "name": "Stingray Smooth Jazz"
-    },
-    {
-      "name": "Stingray The Spa"
-    },
-    {
-      "name": "Stingray Urban Beat"
-    },
-    {
       "name": "Кулинар ТВ"
-    },
-    {
-      "name": "Stingray Naturescape"
-    },
-    {
-      "name": "ZenLIFE by Stingray"
     },
     {
       "name": "8 Канал"
