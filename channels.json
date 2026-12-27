@@ -870,11 +870,40 @@
       ]
     },
     {
+      "name": "Muzhskoe Kino (Боевики)",
+      "group": "Фильмы",
+      "match": [
+        "Muzhskoe Kino",
+        "Мужское Кино"
+      ]
+    },
+    {
+      "name": "Antenna Боевики (Боевики)",
+      "group": "Фильмы",
+      "match": [
+        "Antenna Боевики"
+      ]
+    },
+    {
       "name": "Кинохит HD (Hits)",
       "match": [
         "Кинохит"
       ],
       "group": "Фильмы"
+    },
+    {
+      "name": "Amedia Hit (Hits)",
+      "group": "Фильмы",
+      "match": [
+        "Amedia Hit"
+      ]
+    },
+    {
+      "name": "КАДР Хиты (Hits)",
+      "group": "Фильмы",
+      "match": [
+        "КАДР Хиты"
+      ]
     },
     {
       "name": "Antenna Кино 80-х (Classics)",
@@ -884,10 +913,67 @@
       ]
     },
     {
+      "name": "Antenna Кино 70-х (Classics)",
+      "group": "Фильмы",
+      "match": [
+        "Antenna Кино 70-х"
+      ]
+    },
+    {
       "name": "Antenna Кино 2000-х (Classics)",
       "group": "Фильмы",
       "match": [
         "Antenna Кино 2000-х"
+      ]
+    },
+    {
+      "name": "Hollywood (Classics)",
+      "group": "Фильмы",
+      "match": [
+        "Hollywood"
+      ]
+    },
+    {
+      "name": "Советская киноклассика (USSR)",
+      "group": "Фильмы",
+      "match": [
+        "Советская киноклассика"
+      ]
+    },
+    {
+      "name": "Золотая Коллекция (USSR)",
+      "group": "Фильмы",
+      "match": [
+        "Золотая Коллекция"
+      ]
+    },
+    {
+      "name": "КАДР Советское (USSR)",
+      "group": "Фильмы",
+      "match": [
+        "КАДР Советское"
+      ]
+    },
+    {
+      "name": "Мосфильм (USSR)",
+      "match": [
+        "Мосфильм",
+        "Mosfilm"
+      ],
+      "group": "Фильмы"
+    },
+    {
+      "name": "Antenna Советское (USSR)",
+      "group": "Фильмы",
+      "match": [
+        "Antenna Советское"
+      ]
+    },
+    {
+      "name": "Мосфильм (USSR)",
+      "group": "Фильмы",
+      "match": [
+        "Мосфильм"
       ]
     },
     {
@@ -907,25 +993,18 @@
       ]
     },
     {
+      "name": "Родное Кино (RU)",
+      "group": "Фильмы",
+      "match": [
+        "Родное Кино"
+      ]
+    },
+    {
       "name": "Русский Иллюзия (RU)",
       "group": "Фильмы",
       "match": [
         "Russkiy Illusion",
         "Русский Иллюзия"
-      ]
-    },
-    {
-      "name": "Amedia Hit (Hits)",
-      "group": "Фильмы",
-      "match": [
-        "Amedia Hit"
-      ]
-    },
-    {
-      "name": "Мосфильм (USSR)",
-      "group": "Фильмы",
-      "match": [
-        "Мосфильм"
       ]
     },
     {
@@ -941,6 +1020,22 @@
       "group": "Фильмы",
       "match": [
         "Родное кино"
+      ]
+    },
+    {
+      "name": "Hashe Novoe Kino (RU)",
+      "match": [
+        "Hashe Novoe Kino",
+        "Новое Кино",
+        "Наше Новое Кино"
+      ],
+      "group": "Фильмы"
+    },
+    {
+      "name": "Antenna Новинки (New)",
+      "group": "Фильмы",
+      "match": [
+        "Antenna Новинки"
       ]
     },
     {
@@ -961,41 +1056,66 @@
       ]
     },
     {
-      "name": "Кино ТВ HD",
-      "match": [
-        "KINO TV HD"
-      ],
-      "group": "Фильмы"
-    },
-    {
-      "name": "viju TV1000",
-      "match": [
-        "=viju TV1000",
-        "=viju TV1000 HD",
-        "=TV1000"
-      ],
-      "group": "Фильмы"
-    },
-    {
-      "name": "Киномикс",
-      "match": [
-        "Киномикс"
-      ],
-      "group": "Фильмы"
-    },
-    {
-      "name": "Дом Кино",
+      "name": "Киносемья (Family)",
       "group": "Фильмы",
       "match": [
-        "Dom Kino",
-        "Дом Кино"
+        "Киносемья"
       ]
     },
     {
-      "name": "Дом Кино International",
+      "name": "КАДР Мелодрама (Family)",
       "group": "Фильмы",
       "match": [
-        "Dom Kino International"
+        "КАДР Мелодрама"
+      ]
+    },
+    {
+      "name": "Antenna Для всей семьи (Family)",
+      "group": "Фильмы",
+      "match": [
+        "Antenna Для всей семьи"
+      ]
+    },
+    {
+      "name": "Antenna Семейные (Family)",
+      "group": "Фильмы",
+      "match": [
+        "Antenna Семейные"
+      ]
+    },
+    {
+      "name": "Antenna Новогодние (Family)",
+      "group": "Фильмы",
+      "match": [
+        "Antenna Новогодние"
+      ]
+    },
+    {
+      "name": "Antenna Фэнтези (Fantasy)",
+      "group": "Фильмы",
+      "match": [
+        "Antenna Фэнтези"
+      ]
+    },
+    {
+      "name": "Фэнтези Фильмы (Fantasy)",
+      "group": "Фильмы",
+      "match": [
+        "Фэнтези Фильмы"
+      ]
+    },
+    {
+      "name": "КАДР Фантастика (Fantasy)",
+      "group": "Фильмы",
+      "match": [
+        "КАДР Фантастика"
+      ]
+    },
+    {
+      "name": "Antenna Супергерои (Fantasy)",
+      "group": "Фильмы",
+      "match": [
+        "Antenna Супергерои"
       ]
     },
     {
@@ -1007,11 +1127,18 @@
       ]
     },
     {
-      "name": "Еврокино",
-      "group": "Фильмы",
+      "name": "Кино ТВ HD",
       "match": [
-        "Еврокино"
-      ]
+        "KINO TV HD"
+      ],
+      "group": "Фильмы"
+    },
+    {
+      "name": "Киномикс",
+      "match": [
+        "Киномикс"
+      ],
+      "group": "Фильмы"
     },
     {
       "name": "TV 21 International",
@@ -1021,10 +1148,17 @@
       ]
     },
     {
-      "name": "Antenna Фэнтези (Fantasy)",
+      "name": "Еврокино",
       "group": "Фильмы",
       "match": [
-        "Antenna Фэнтези"
+        "Еврокино"
+      ]
+    },
+    {
+      "name": "Дом Кино International",
+      "group": "Фильмы",
+      "match": [
+        "Dom Kino International"
       ]
     },
     {
@@ -1034,6 +1168,23 @@
         "Kinopokaz",
         "Кинопоказ"
       ]
+    },
+    {
+      "name": "Дом Кино",
+      "group": "Фильмы",
+      "match": [
+        "Dom Kino",
+        "Дом Кино"
+      ]
+    },
+    {
+      "name": "viju TV1000",
+      "match": [
+        "=viju TV1000",
+        "=viju TV1000 HD",
+        "=TV1000"
+      ],
+      "group": "Фильмы"
     },
     {
       "name": "Кино 1 International",
@@ -1057,40 +1208,11 @@
       ]
     },
     {
-      "name": "Muzhskoe Kino (Боевики)",
-      "group": "Фильмы",
-      "match": [
-        "Muzhskoe Kino",
-        "Мужское Кино"
-      ]
-    },
-    {
-      "name": "Hollywood (Classics)",
-      "group": "Фильмы",
-      "match": [
-        "Hollywood"
-      ]
-    },
-    {
       "name": "Kino TV",
       "group": "Фильмы",
       "match": [
         "Kino TV",
         "Кино ТВ"
-      ]
-    },
-    {
-      "name": "Золотая Коллекция (USSR)",
-      "group": "Фильмы",
-      "match": [
-        "Золотая Коллекция"
-      ]
-    },
-    {
-      "name": "Родное Кино (RU)",
-      "group": "Фильмы",
-      "match": [
-        "Родное Кино"
       ]
     },
     {
@@ -1120,6 +1242,10 @@
       "group": "Фильмы"
     },
     {
+      "name": "Antenna История",
+      "group": "Фильмы"
+    },
+    {
       "name": "Киноман",
       "group": "Фильмы",
       "match": [
@@ -1138,15 +1264,6 @@
       "group": "Фильмы"
     },
     {
-      "name": "Hashe Novoe Kino (RU)",
-      "match": [
-        "Hashe Novoe Kino",
-        "Новое Кино",
-        "Наше Новое Кино"
-      ],
-      "group": "Фильмы"
-    },
-    {
       "name": "TV XXI",
       "group": "Фильмы"
     },
@@ -1155,129 +1272,12 @@
       "group": "Фильмы"
     },
     {
-      "name": "Мосфильм (USSR)",
-      "match": [
-        "Мосфильм",
-        "Mosfilm"
-      ],
-      "group": "Фильмы"
-    },
-    {
       "name": "Кино 24",
       "group": "Фильмы"
     },
     {
-      "name": "Antenna Кино 70-х (Classics)",
-      "group": "Фильмы",
-      "match": [
-        "Antenna Кино 70-х"
-      ]
-    },
-    {
-      "name": "Antenna Новогодние (Family)",
-      "group": "Фильмы",
-      "match": [
-        "Antenna Новогодние"
-      ]
-    },
-    {
-      "name": "Antenna Семейные (Family)",
-      "group": "Фильмы",
-      "match": [
-        "Antenna Семейные"
-      ]
-    },
-    {
-      "name": "Antenna Для всей семьи (Family)",
-      "group": "Фильмы",
-      "match": [
-        "Antenna Для всей семьи"
-      ]
-    },
-    {
       "name": "Amedia1",
       "group": "Фильмы"
-    },
-    {
-      "name": "Киносемья (Family)",
-      "group": "Фильмы",
-      "match": [
-        "Киносемья"
-      ]
-    },
-    {
-      "name": "Antenna История",
-      "group": "Фильмы"
-    },
-    {
-      "name": "Antenna Новинки (New)",
-      "group": "Фильмы",
-      "match": [
-        "Antenna Новинки"
-      ]
-    },
-    {
-      "name": "КАДР Хиты (Hits)",
-      "group": "Фильмы",
-      "match": [
-        "КАДР Хиты"
-      ]
-    },
-    {
-      "name": "Советская киноклассика (USSR)",
-      "group": "Фильмы",
-      "match": [
-        "Советская киноклассика"
-      ]
-    },
-    {
-      "name": "Antenna Боевики (Боевики)",
-      "group": "Фильмы",
-      "match": [
-        "Antenna Боевики"
-      ]
-    },
-    {
-      "name": "Antenna Советское (USSR)",
-      "group": "Фильмы",
-      "match": [
-        "Antenna Советское"
-      ]
-    },
-    {
-      "name": "КАДР Мелодрама (Family)",
-      "group": "Фильмы",
-      "match": [
-        "КАДР Мелодрама"
-      ]
-    },
-    {
-      "name": "КАДР Советское (USSR)",
-      "group": "Фильмы",
-      "match": [
-        "КАДР Советское"
-      ]
-    },
-    {
-      "name": "КАДР Фантастика (Fantasy)",
-      "group": "Фильмы",
-      "match": [
-        "КАДР Фантастика"
-      ]
-    },
-    {
-      "name": "Фэнтези Фильмы (Fantasy)",
-      "group": "Фильмы",
-      "match": [
-        "Фэнтези Фильмы"
-      ]
-    },
-    {
-      "name": "Antenna Супергерои (Fantasy)",
-      "group": "Фильмы",
-      "match": [
-        "Antenna Супергерои"
-      ]
     },
     {
       "name": "Премиальное HD",
