@@ -742,23 +742,6 @@
       "group": "Adults"
     },
     {
-      "name": "viju TV1000 Premiera (Новинки)",
-      "group": "Фильмы",
-      "match": [
-        "viju+ Premiere HD",
-        "viju+ Premiere",
-        "vip Premiere"
-      ]
-    },
-    {
-      "name": "viju TV1000 Megahit (Hits)",
-      "group": "Фильмы",
-      "match": [
-        "viju+ Megahit",
-        "VIP Megahit"
-      ]
-    },
-    {
       "name": "viju TV1000 Comedy (Comedy)",
       "group": "Фильмы",
       "match": [
@@ -890,6 +873,14 @@
         "Кинохит"
       ],
       "group": "Фильмы"
+    },
+    {
+      "name": "viju TV1000 Megahit (Hits)",
+      "group": "Фильмы",
+      "match": [
+        "viju+ Megahit",
+        "VIP Megahit"
+      ]
     },
     {
       "name": "Amedia Hit (Hits)",
@@ -1032,10 +1023,12 @@
       "group": "Фильмы"
     },
     {
-      "name": "Antenna Новинки (New)",
+      "name": "viju TV1000 Premiera (Новинки)",
       "group": "Фильмы",
       "match": [
-        "Antenna Новинки"
+        "viju+ Premiere HD",
+        "viju+ Premiere",
+        "vip Premiere"
       ]
     },
     {
@@ -1045,6 +1038,13 @@
         "Kinopremyera"
       ],
       "group": "Фильмы"
+    },
+    {
+      "name": "Antenna Новинки (New)",
+      "group": "Фильмы",
+      "match": [
+        "Antenna Новинки"
+      ]
     },
     {
       "name": "Киносемья (Family)",
