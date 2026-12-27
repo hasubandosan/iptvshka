@@ -776,7 +776,7 @@
       ]
     },
     {
-      "name": "viju TV1000 Russkoe",
+      "name": "viju TV1000 Russkoe (RU)",
       "group": "Фильмы",
       "match": [
         "viju TV1000 Russkoe",
@@ -821,7 +821,7 @@
       ]
     },
     {
-      "name": "Родное кино",
+      "name": "Родное кино (RU)",
       "group": "Фильмы",
       "match": [
         "Родное кино"
@@ -948,24 +948,27 @@
       ]
     },
     {
-      "name": "Русский Бестселлер",
+      "name": "Русский Бестселлер (RU)",
       "group": "Фильмы",
       "match": [
-        "Russkiy Bestseller"
+        "Russkiy Bestseller",
+        "Русский Бестселлер"
       ]
     },
     {
-      "name": "Русский Детектив",
+      "name": "Русский Детектив (RU)",
       "group": "Фильмы",
       "match": [
-        "Russkiy Detektiv"
+        "Russkiy Detektiv",
+        "Русский Детектив"
       ]
     },
     {
-      "name": "Русский Иллюзия",
+      "name": "Русский Иллюзия (RU)",
       "group": "Фильмы",
       "match": [
-        "Russkiy Illusion"
+        "Russkiy Illusion",
+        "Русский Иллюзия"
       ]
     },
     {
@@ -976,17 +979,19 @@
       ]
     },
     {
-      "name": "Komedia",
+      "name": "Komedia (Comedy)",
       "group": "Фильмы",
       "match": [
-        "Komedia"
+        "Komedia",
+        "Комедия"
       ]
     },
     {
-      "name": "Komediynoe HD",
+      "name": "Komediynoe HD (Comedy)",
       "group": "Фильмы",
       "match": [
-        "Komediynoe HD"
+        "Komediynoe HD",
+        "Комедийное"
       ]
     },
     {
@@ -1081,10 +1086,11 @@
       "group": "Фильмы"
     },
     {
-      "name": "Hashe Novoe Kino",
+      "name": "Hashe Novoe Kino (RU)",
       "match": [
         "Hashe Novoe Kino",
-        "Новое Кино"
+        "Новое Кино",
+        "Наше Новое Кино"
       ],
       "group": "Фильмы"
     },
@@ -1101,8 +1107,11 @@
       "group": "Фильмы"
     },
     {
-      "name": "Родное Кино",
-      "group": "Фильмы"
+      "name": "Родное Кино (RU)",
+      "group": "Фильмы",
+      "match": [
+        "Родное Кино"
+      ]
     },
     {
       "name": "Antenna Кино 70-х",
@@ -1116,8 +1125,11 @@
       ]
     },
     {
-      "name": "Antenna Комедии",
-      "group": "Фильмы"
+      "name": "Antenna Комедии (Comedy)",
+      "group": "Фильмы",
+      "match": [
+        "Antenna Комедии"
+      ]
     },
     {
       "name": "Antenna Новогодние",
@@ -1128,8 +1140,11 @@
       "group": "Фильмы"
     },
     {
-      "name": "Antenna Комедийные",
-      "group": "Фильмы"
+      "name": "Antenna Комедийные (Comedy)",
+      "group": "Фильмы",
+      "match": [
+        "Antenna Комедийные"
+      ]
     },
     {
       "name": "Antenna Для всей семьи",
@@ -1144,8 +1159,11 @@
       "group": "Фильмы"
     },
     {
-      "name": "Antenna Новинки",
-      "group": "Фильмы"
+      "name": "Antenna Новинки (New)",
+      "group": "Фильмы",
+      "match": [
+        "Antenna Новинки"
+      ]
     },
     {
       "name": "Antenna Супергерои",
@@ -1174,8 +1192,11 @@
       "group": "Фильмы"
     },
     {
-      "name": "КАДР Комедия",
-      "group": "Фильмы"
+      "name": "КАДР Комедия (Comedy)",
+      "group": "Фильмы",
+      "match": [
+        "КАДР Комедия"
+      ]
     },
     {
       "name": "КАДР Советское (USSR)",
@@ -1185,8 +1206,11 @@
       ]
     },
     {
-      "name": "КАДР Боевик",
-      "group": "Фильмы"
+      "name": "КАДР Боевик (Боевики)",
+      "group": "Фильмы",
+      "match": [
+        "КАДР Боевик"
+      ]
     },
     {
       "name": "КАДР Хиты (Hits)",
@@ -1212,8 +1236,11 @@
       "group": "Фильмы"
     },
     {
-      "name": "Комедийные фильмы",
-      "group": "Фильмы"
+      "name": "Комедийные фильмы (Comedy)",
+      "group": "Фильмы",
+      "match": [
+        "Комедийные фильмы"
+      ]
     },
     {
       "name": "Советская киноклассика (USSR)",
