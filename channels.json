@@ -91,6 +91,10 @@
       "group": "Общее"
     },
     {
+      "name": "Суббота",
+      "group": "Общее"
+    },
+    {
       "name": "viju+ Planet",
       "match": [
         "viju+ Planet"
@@ -492,6 +496,21 @@
     },
     {
       "name": "ZenLIFE by Stingray",
+      "group": "Музыка"
+    },
+    {
+      "name": "Музыка 1 International",
+      "group": "Музыка"
+    },
+    {
+      "name": "Музыка 2 International",
+      "group": "Музыка"
+    },
+    {
+      "name": "Жара ТВ",
+      "match": [
+        "Жара"
+      ],
       "group": "Музыка"
     },
     {
@@ -1002,6 +1021,182 @@
       ]
     },
     {
+      "name": "Antenna Кино 80-х",
+      "group": "Фильмы"
+    },
+    {
+      "name": "Antenna Фэнтези",
+      "group": "Фильмы"
+    },
+    {
+      "name": "Antenna Кино 2000-х",
+      "group": "Фильмы"
+    },
+    {
+      "name": "Кинокомедия",
+      "group": "Фильмы"
+    },
+    {
+      "name": "Hollywood",
+      "group": "Фильмы"
+    },
+    {
+      "name": "Золотая Коллекция",
+      "group": "Фильмы"
+    },
+    {
+      "name": "Amedia2",
+      "group": "Фильмы"
+    },
+    {
+      "name": "Кино 24",
+      "group": "Фильмы"
+    },
+    {
+      "name": "TV XXI",
+      "group": "Фильмы"
+    },
+    {
+      "name": "Kineko",
+      "group": "Фильмы"
+    },
+    {
+      "name": "Мосфильм",
+      "match": [
+        "Мосфильм",
+        "Mosfilm"
+      ],
+      "group": "Фильмы"
+    },
+    {
+      "name": "Hashe Novoe Kino",
+      "match": [
+        "Hashe Novoe Kino",
+        "Новое Кино"
+      ],
+      "group": "Фильмы"
+    },
+    {
+      "name": "Muzhskoe Kino",
+      "group": "Фильмы"
+    },
+    {
+      "name": "Amedia1",
+      "group": "Фильмы"
+    },
+    {
+      "name": "Родное Кино",
+      "group": "Фильмы"
+    },
+    {
+      "name": "Antenna Кино 70-х",
+      "group": "Фильмы"
+    },
+    {
+      "name": "Antenna Детективы",
+      "group": "Фильмы"
+    },
+    {
+      "name": "Antenna Комедии",
+      "group": "Фильмы"
+    },
+    {
+      "name": "Antenna Новогодние",
+      "group": "Фильмы"
+    },
+    {
+      "name": "Antenna Семейные",
+      "group": "Фильмы"
+    },
+    {
+      "name": "Antenna Комедийные",
+      "group": "Фильмы"
+    },
+    {
+      "name": "Antenna Для всей семьи",
+      "group": "Фильмы"
+    },
+    {
+      "name": "Antenna История",
+      "group": "Фильмы"
+    },
+    {
+      "name": "Antenna Новинки",
+      "group": "Фильмы"
+    },
+    {
+      "name": "Antenna Супергерои",
+      "group": "Фильмы"
+    },
+    {
+      "name": "Antenna Боевики",
+      "group": "Фильмы"
+    },
+    {
+      "name": "Antenna Советское",
+      "group": "Фильмы"
+    },
+    {
+      "name": "КАДР Мелодрама",
+      "group": "Фильмы"
+    },
+    {
+      "name": "КАДР Фантастика",
+      "group": "Фильмы"
+    },
+    {
+      "name": "КАДР Комедия",
+      "group": "Фильмы"
+    },
+    {
+      "name": "КАДР Советское",
+      "group": "Фильмы"
+    },
+    {
+      "name": "КАДР Боевик",
+      "group": "Фильмы"
+    },
+    {
+      "name": "КАДР Хиты",
+      "group": "Фильмы"
+    },
+    {
+      "name": "Иллюзион+",
+      "group": "Фильмы"
+    },
+    {
+      "name": "CineMax",
+      "group": "Фильмы"
+    },
+    {
+      "name": "Фильмач",
+      "group": "Фильмы"
+    },
+    {
+      "name": "Премиальное HD",
+      "group": "Фильмы"
+    },
+    {
+      "name": "Комедийные фильмы",
+      "group": "Фильмы"
+    },
+    {
+      "name": "Советская киноклассика",
+      "group": "Фильмы"
+    },
+    {
+      "name": "Cinema",
+      "group": "Фильмы"
+    },
+    {
+      "name": "Фэнтези Фильмы",
+      "group": "Фильмы"
+    },
+    {
+      "name": "Киносемья",
+      "group": "Фильмы"
+    },
+    {
       "name": "Матч! Футбол 3",
       "match": [
         "Матч! Футбол 3"
@@ -1045,6 +1240,10 @@
     },
     {
       "name": "Sky Sports",
+      "group": "Спорт"
+    },
+    {
+      "name": "ESPN",
       "group": "Спорт"
     },
     {
@@ -1160,171 +1359,22 @@
       "group": "Детские"
     },
     {
-      "name": "ESPN"
+      "name": "Tom and Jerry",
+      "group": "Детские"
     },
     {
-      "name": "Tom and Jerry"
+      "name": "Чип и Дейл",
+      "group": "Детские"
     },
     {
-      "name": "Чип и Дейл"
-    },
-    {
-      "name": "Музыка 1 International"
-    },
-    {
-      "name": "Музыка 2 International"
+      "name": "Antenna Мультфильмы",
+      "group": "Детские"
     },
     {
       "name": "Factoria TV"
     },
     {
       "name": "TVM3"
-    },
-    {
-      "name": "Суббота"
-    },
-    {
-      "name": "Жара ТВ",
-      "match": [
-        "Жара"
-      ]
-    },
-    {
-      "name": "Muzhskoe Kino"
-    },
-    {
-      "name": "Hashe Novoe Kino",
-      "match": [
-        "Hashe Novoe Kino",
-        "Новое Кино"
-      ]
-    },
-    {
-      "name": "Мосфильм",
-      "match": [
-        "Мосфильм",
-        "Mosfilm"
-      ]
-    },
-    {
-      "name": "Kineko"
-    },
-    {
-      "name": "TV XXI"
-    },
-    {
-      "name": "Кино 24"
-    },
-    {
-      "name": "Amedia1"
-    },
-    {
-      "name": "Amedia2"
-    },
-    {
-      "name": "Cinema"
-    },
-    {
-      "name": "Золотая Коллекция"
-    },
-    {
-      "name": "Hollywood"
-    },
-    {
-      "name": "Иллюзион+"
-    },
-    {
-      "name": "Кинокомедия"
-    },
-    {
-      "name": "Родное Кино"
-    },
-    {
-      "name": "Antenna Кино 2000-х"
-    },
-    {
-      "name": "Antenna Кино 70-х"
-    },
-    {
-      "name": "Antenna Кино 80-х"
-    },
-    {
-      "name": "Antenna Детективы"
-    },
-    {
-      "name": "Antenna Для всей семьи"
-    },
-    {
-      "name": "Antenna Фэнтези"
-    },
-    {
-      "name": "Antenna История"
-    },
-    {
-      "name": "Antenna Комедии"
-    },
-    {
-      "name": "Antenna Комедийные"
-    },
-    {
-      "name": "Antenna Мультфильмы"
-    },
-    {
-      "name": "Antenna Новинки"
-    },
-    {
-      "name": "Antenna Новогодние"
-    },
-    {
-      "name": "Antenna Семейные"
-    },
-    {
-      "name": "Antenna Супергерои"
-    },
-    {
-      "name": "Antenna Боевики"
-    },
-    {
-      "name": "Antenna Советское"
-    },
-    {
-      "name": "КАДР Боевик"
-    },
-    {
-      "name": "КАДР Хиты"
-    },
-    {
-      "name": "КАДР Советское"
-    },
-    {
-      "name": "КАДР Комедия"
-    },
-    {
-      "name": "КАДР Фантастика"
-    },
-    {
-      "name": "КАДР Мелодрама"
-    },
-    {
-      "name": "CineMax"
-    },
-    {
-      "name": "Фэнтези Фильмы"
-    },
-    {
-      "name": "Комедийные фильмы"
-    },
-    {
-      "name": "Фильмач"
-    },
-    {
-      "name": "Советская киноклассика"
-    },
-    {
-      "name": "Киносемья"
-    },
-    {
-      "name": "Премиальное HD"
     }
   ]
 }
