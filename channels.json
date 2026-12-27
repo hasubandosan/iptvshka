@@ -1119,6 +1119,47 @@
       ]
     },
     {
+      "name": "viju TV1000",
+      "match": [
+        "=viju TV1000",
+        "=viju TV1000 HD",
+        "=TV1000"
+      ],
+      "group": "Фильмы"
+    },
+    {
+      "name": "Кинопоказ",
+      "group": "Фильмы",
+      "match": [
+        "Kinopokaz",
+        "Кинопоказ"
+      ]
+    },
+    {
+      "name": "Киномикс",
+      "match": [
+        "Киномикс",
+        "Kinomiks"
+      ],
+      "group": "Фильмы"
+    },
+    {
+      "name": "Amedia1",
+      "group": "Фильмы"
+    },
+    {
+      "name": "Amedia2",
+      "group": "Фильмы"
+    },
+    {
+      "name": "Премиальное",
+      "group": "Фильмы",
+      "match": [
+        "Премиальное",
+        "Premialnoe"
+      ]
+    },
+    {
       "name": "Дом Кино Premium",
       "group": "Фильмы",
       "match": [
@@ -1127,25 +1168,18 @@
       ]
     },
     {
-      "name": "Кино ТВ HD",
-      "match": [
-        "KINO TV HD"
-      ],
-      "group": "Фильмы"
-    },
-    {
-      "name": "Киномикс",
-      "match": [
-        "Киномикс"
-      ],
-      "group": "Фильмы"
-    },
-    {
       "name": "TV 21 International",
       "group": "Фильмы",
       "match": [
         "TV 21 International"
       ]
+    },
+    {
+      "name": "Кино ТВ HD",
+      "match": [
+        "KINO TV HD"
+      ],
+      "group": "Фильмы"
     },
     {
       "name": "Еврокино",
@@ -1162,29 +1196,12 @@
       ]
     },
     {
-      "name": "Кинопоказ",
-      "group": "Фильмы",
-      "match": [
-        "Kinopokaz",
-        "Кинопоказ"
-      ]
-    },
-    {
       "name": "Дом Кино",
       "group": "Фильмы",
       "match": [
         "Dom Kino",
         "Дом Кино"
       ]
-    },
-    {
-      "name": "viju TV1000",
-      "match": [
-        "=viju TV1000",
-        "=viju TV1000 HD",
-        "=TV1000"
-      ],
-      "group": "Фильмы"
     },
     {
       "name": "Кино 1 International",
@@ -1216,10 +1233,10 @@
       ]
     },
     {
-      "name": "Премиальное",
+      "name": "Киноман",
       "group": "Фильмы",
       "match": [
-        "Premialnoe"
+        "Kinoman"
       ]
     },
     {
@@ -1246,24 +1263,6 @@
       "group": "Фильмы"
     },
     {
-      "name": "Киноман",
-      "group": "Фильмы",
-      "match": [
-        "Kinoman"
-      ]
-    },
-    {
-      "name": "Киномикс",
-      "group": "Фильмы",
-      "match": [
-        "Kinomiks"
-      ]
-    },
-    {
-      "name": "Amedia2",
-      "group": "Фильмы"
-    },
-    {
       "name": "TV XXI",
       "group": "Фильмы"
     },
@@ -1273,14 +1272,6 @@
     },
     {
       "name": "Кино 24",
-      "group": "Фильмы"
-    },
-    {
-      "name": "Amedia1",
-      "group": "Фильмы"
-    },
-    {
-      "name": "Премиальное HD",
       "group": "Фильмы"
     },
     {
