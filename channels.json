@@ -809,10 +809,11 @@
       ]
     },
     {
-      "name": "Мужское кино (Боевики)",
+      "name": "Мужское Кино  (Боевики)",
       "group": "Фильмы",
       "match": [
-        "Мужское кино"
+        "Muzhskoe Kino",
+        "Мужское Кино"
       ]
     },
     {
@@ -853,26 +854,11 @@
       ]
     },
     {
-      "name": "Muzhskoe Kino (Боевики)",
-      "group": "Фильмы",
-      "match": [
-        "Muzhskoe Kino",
-        "Мужское Кино"
-      ]
-    },
-    {
       "name": "Antenna Боевики (Боевики)",
       "group": "Фильмы",
       "match": [
         "Antenna Боевики"
       ]
-    },
-    {
-      "name": "Кинохит HD (Hits)",
-      "match": [
-        "Кинохит"
-      ],
-      "group": "Фильмы"
     },
     {
       "name": "viju TV1000 Megahit (Hits)",
@@ -883,6 +869,20 @@
       ]
     },
     {
+      "name": "Кинохит HD (Hits)",
+      "match": [
+        "Кинохит"
+      ],
+      "group": "Фильмы"
+    },
+    {
+      "name": "КАДР Хиты (Hits)",
+      "group": "Фильмы",
+      "match": [
+        "КАДР Хиты"
+      ]
+    },
+    {
       "name": "Amedia Hit (Hits)",
       "group": "Фильмы",
       "match": [
@@ -890,10 +890,17 @@
       ]
     },
     {
-      "name": "КАДР Хиты (Hits)",
+      "name": "Hollywood (Classics)",
       "group": "Фильмы",
       "match": [
-        "КАДР Хиты"
+        "Hollywood"
+      ]
+    },
+    {
+      "name": "Antenna Кино 2000-х (Classics)",
+      "group": "Фильмы",
+      "match": [
+        "Antenna Кино 2000-х"
       ]
     },
     {
@@ -908,20 +915,6 @@
       "group": "Фильмы",
       "match": [
         "Antenna Кино 70-х"
-      ]
-    },
-    {
-      "name": "Antenna Кино 2000-х (Classics)",
-      "group": "Фильмы",
-      "match": [
-        "Antenna Кино 2000-х"
-      ]
-    },
-    {
-      "name": "Hollywood (Classics)",
-      "group": "Фильмы",
-      "match": [
-        "Hollywood"
       ]
     },
     {
