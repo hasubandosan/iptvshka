@@ -1,8 +1,8 @@
 #EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"
 #EXTINF:-1 group-title="Adults",Dorcel HD Smakovka
 http://212.102.38.45/live/test_dorcel_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="Adults",Reality Kings TV
-http://212.102.38.45/live/test_realitykings_sd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="ABC.us@KTRKTV" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="Adults",Reality Kings TV
+https://amg01438-amg01438c18-vizio-us-10901.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Adults",Barely Legal
 http://185.23.80.23:8080/BarelyLegal/index.m3u8
 #EXTINF:-1 group-title="Adults",Blue Hustler
@@ -24,7 +24,7 @@ http://151.237.83.99:5500/PassionXXX
 #EXTINF:-1 group-title="Adults",Desire
 http://212.102.38.45/live/test_desire_hd_hevc/playlist.m3u8
 #EXTINF:-1 group-title="Adults",Erox
-http://212.102.38.45/live/test_erox_hd_hevc/playlist.m3u8
+http://212.102.38.45/live/test_eroxxx_hd_hevc/playlist.m3u8
 #EXTINF:-1 group-title="Adults",Eroxxx
 http://212.102.38.45/live/test_eroxxx_hd_hevc/playlist.m3u8
 #EXTINF:-1 group-title="Adults",EroXXX_HD
